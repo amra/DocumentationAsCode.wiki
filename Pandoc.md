@@ -1,3 +1,5 @@
+Roadmap: https://github.com/jgm/pandoc/wiki/Roadmap
+
 # Filters
 - https://github.com/jgm/pandocfilters
 - https://github.com/pandoc/lua-filters
