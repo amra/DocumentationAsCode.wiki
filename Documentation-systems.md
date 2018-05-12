@@ -1,3 +1,7 @@
+# Markdown
+- history: https://en.wikipedia.org/wiki/Markdown
+- flavors: https://github.com/commonmark/CommonMark/wiki/Markdown-Flavors
+
 # Open source
 - Docsify: https://docsify.js.org
 
