@@ -1,0 +1,10 @@
+# Comment examples/plugin
+- aroc/side-comments
+  - http://aroc.github.io/side-comments-demo
+  - https://github.com/aroc/side-comments
+- https://github.com/GitbookIO/plugin-comment
+- https://wordpress.org/plugins/inline-comments/
+- http://answers.livefyre.com/developers/app-integrations/sidenotes/
+
+## Examples
+- medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
