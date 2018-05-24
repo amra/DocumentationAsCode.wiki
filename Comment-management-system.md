@@ -17,4 +17,5 @@
   - http://futureofthebook.org/commentpress/
   - http://futureofthebook.org/commentpress/a-multipage-post/2/
   - https://github.com/IFBook/commentpress-core
+  - as WP plugin: https://wordpress.org/plugins/commentpress-core/
   - example: http://commons.digitalthoreau.org/walden/
