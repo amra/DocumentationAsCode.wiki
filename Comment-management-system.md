@@ -20,3 +20,6 @@
   - as WP plugin: https://wordpress.org/plugins/commentpress-core/
   - example: http://commons.digitalthoreau.org/walden/
 - Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
+- FactLink
+  - https://factlink.com/on-your-site
+  - https://wordpress.org/plugins/factlink/
