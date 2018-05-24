@@ -19,3 +19,4 @@
   - https://github.com/IFBook/commentpress-core
   - as WP plugin: https://wordpress.org/plugins/commentpress-core/
   - example: http://commons.digitalthoreau.org/walden/
+- Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
