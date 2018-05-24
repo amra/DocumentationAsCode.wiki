@@ -9,18 +9,19 @@
 - strategio side-comments
   - http://www.strategio.fr/projet/wp-side-comments/
   - https://github.com/strategio/wpsidecomments
-## Examples
-- medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
-- Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
-  - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
 - [CommentPress](https://vimeo.com/158644972)
   - http://futureofthebook.org/commentpress/
   - http://futureofthebook.org/commentpress/a-multipage-post/2/
   - https://github.com/IFBook/commentpress-core
   - as WP plugin: https://wordpress.org/plugins/commentpress-core/
   - example: http://commons.digitalthoreau.org/walden/
-- Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
 - FactLink
   - https://factlink.com/on-your-site
   - https://wordpress.org/plugins/factlink/
   - https://github.com/Factlink/factlink-core
+## Examples
+- medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
+- Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
+## Discussions
+- Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
+  - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
