@@ -20,6 +20,10 @@
 - https://factlink.com/on-your-site
 - https://wordpress.org/plugins/factlink/
 - https://github.com/Factlink/factlink-core
+### Annotator
+- http://annotatorjs.org/
+#### hypothes.is
+- https://web.hypothes.is/
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
 - Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
