@@ -9,19 +9,21 @@
 - strategio side-comments
   - http://www.strategio.fr/projet/wp-side-comments/
   - https://github.com/strategio/wpsidecomments
-- [CommentPress](https://vimeo.com/158644972)
-  - http://futureofthebook.org/commentpress/
-  - http://futureofthebook.org/commentpress/a-multipage-post/2/
-  - https://github.com/IFBook/commentpress-core
-  - as WP plugin: https://wordpress.org/plugins/commentpress-core/
-  - example: http://commons.digitalthoreau.org/walden/
-- FactLink
-  - https://factlink.com/on-your-site
-  - https://wordpress.org/plugins/factlink/
-  - https://github.com/Factlink/factlink-core
+### CommentPress
+- video: https://vimeo.com/158644972
+- http://futureofthebook.org/commentpress/
+- http://futureofthebook.org/commentpress/a-multipage-post/2/
+- https://github.com/IFBook/commentpress-core
+- as WP plugin: https://wordpress.org/plugins/commentpress-core/
+- example: http://commons.digitalthoreau.org/walden/
+### FactLink
+- https://factlink.com/on-your-site
+- https://wordpress.org/plugins/factlink/
+- https://github.com/Factlink/factlink-core
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
 - Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
 ## Discussions
 - Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
   - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
+- Are there any online comment or annotation facilities similar to Medium's "Notes" or Google Docs "Comments"?: https://www.quora.com/Are-there-any-online-comment-or-annotation-facilities-similar-to-Mediums-Notes-or-Google-Docs-Comments
