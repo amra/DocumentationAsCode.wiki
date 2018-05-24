@@ -22,11 +22,21 @@
 - https://github.com/Factlink/factlink-core
 ### Annotator
 - http://annotatorjs.org/
-#### hypothes.is
+
+Uses
+- Annotation studio
+  - https://github.com/hyperstudio/Annotation-Studio
+  - http://www.annotationstudio.org/
+
+#### *hypothes.is*
 - https://web.hypothes.is/
+
+
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
 - Project Syndicate: https://www.project-syndicate.org/commentary/j--bradford-delong-argues-that-the-us-will-face-a-dangerous-world-unless-the-federal-reserve-fulfills-its-global-role?barrier=accesspaylog
+
+
 ## Discussions
 - Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
   - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
