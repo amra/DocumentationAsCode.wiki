@@ -21,6 +21,8 @@
 - https://wordpress.org/plugins/factlink/
 - https://github.com/Factlink/factlink-core
 ### Annotator
+Obsolete and development stopped. Successor is hypothes.is
+
 - http://annotatorjs.org/
 
 Uses
@@ -28,9 +30,9 @@ Uses
   - https://github.com/hyperstudio/Annotation-Studio
   - http://www.annotationstudio.org/
 
-#### *hypothes.is*
+#### **hypothes.is**
 - https://web.hypothes.is/
-
+- example: https://web.hypothes.is/faq/
 
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
