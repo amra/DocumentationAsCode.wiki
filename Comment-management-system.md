@@ -12,6 +12,7 @@
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
 - Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
-- CommentPress
+  - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
+- CommentPress 
   - http://futureofthebook.org/commentpress/
   - http://futureofthebook.org/commentpress/a-multipage-post/2/
