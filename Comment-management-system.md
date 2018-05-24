@@ -16,5 +16,6 @@
 - CommentPress 
   - http://futureofthebook.org/commentpress/
   - http://futureofthebook.org/commentpress/a-multipage-post/2/
+  - https://github.com/IFBook/commentpress-core
 - BuddyPress wp plugins
   - http://commons.digitalthoreau.org/walden/
