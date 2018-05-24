@@ -23,3 +23,4 @@
 - FactLink
   - https://factlink.com/on-your-site
   - https://wordpress.org/plugins/factlink/
+  - https://github.com/Factlink/factlink-core
