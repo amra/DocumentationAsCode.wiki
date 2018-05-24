@@ -13,7 +13,8 @@
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
 - Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
   - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
-- [CommentPress](http://commons.digitalthoreau.org/walden/)
+- [CommentPress](https://vimeo.com/158644972)
   - http://futureofthebook.org/commentpress/
   - http://futureofthebook.org/commentpress/a-multipage-post/2/
   - https://github.com/IFBook/commentpress-core
+  - example: http://commons.digitalthoreau.org/walden/
