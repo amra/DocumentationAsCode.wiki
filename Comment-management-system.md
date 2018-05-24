@@ -5,6 +5,7 @@
 - https://github.com/GitbookIO/plugin-comment
 - https://wordpress.org/plugins/inline-comments/
 - http://answers.livefyre.com/developers/app-integrations/sidenotes/
+- https://github.com/jacsonp/wp-side-comments
 
 ## Examples
 - medium.com: https://help.medium.com/hc/en-us/articles/214578008-Respond
