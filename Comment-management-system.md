@@ -41,3 +41,4 @@ Uses
 - Medium Style Commenting Plugins For WordPress Highlight Difficulty In Theme Compatibility: https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility
   - [comment](https://wptavern.com/medium-style-commenting-plugins-for-wordpress-highlight-difficulty-in-theme-compatibility#comment-56507)
 - Are there any online comment or annotation facilities similar to Medium's "Notes" or Google Docs "Comments"?: https://www.quora.com/Are-there-any-online-comment-or-annotation-facilities-similar-to-Mediums-Notes-or-Google-Docs-Comments
+- Is there a plugin for posting inline comments, like in MS Word?: https://wordpress.stackexchange.com/questions/44913/is-there-a-plugin-for-posting-inline-comments-like-in-ms-word?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa
